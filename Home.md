@@ -9,13 +9,13 @@ For now, there are installation instructions for the new 2.0.0 version:
 
 ## Installation Instructions
 
-### For Windows:
+### For Windows
 
 - Download the latest version
 - Open the archive
 - Run the installer that will guide you through the install process
 
-### For macOS:
+### For macOS
 
 Things have got a little complex here as I was spending too much time and effort trying to support macOS builds. The software will only be available using Homebrew.
 
